@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="checkout-page">
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">Shop<span>Ease.</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cart.html">Back to Cart</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Checkout Section -->
+    <main class="auth-container">
+
+        <div class="auth-box checkout-box">
+
+            <h1>Checkout</h1>
+            <p>Complete your delivery and payment details.</p>
+
+            <form id="checkout-form">
+
+                <!-- Delivery Details -->
+                <h3 class="checkout-section-title">
+                    Delivery Information
+                </h3>
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Phone Number"
+                    pattern="[6-9][0-9]{9}"
+                    title="Enter a valid 10-digit Indian mobile number"
+                    maxlength="10"
+                    required
+                >
+
+                <textarea
+                    id="customer-address"
+                    placeholder="Delivery Address"
+                    required
+                ></textarea>
+
+                <input
+                    type="text"
+                    id="customer-city"
+                    placeholder="City"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="customer-pincode"
+                    placeholder="PIN Code"
+                    pattern="[0-9]{6}"
+                    title="Enter a valid 6-digit PIN code"
+                    maxlength="6"
+                    required
+                >
+
+                <!-- Payment Methods -->
+                <h3 class="checkout-section-title">
+                    Select Payment Method
+                </h3>
+
+                <div class="payment-methods">
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                            value="UPI"
+                            required
+                        >
+                        <span>📱 UPI</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                            value="Card"
+                        >
+                        <span>💳 Debit / Credit Card</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                            value="Net Banking"
+                        >
+                        <span>🏦 Net Banking</span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input
+                            type="radio"
+                            name="payment-method"
+                            value="COD"
+                        >
+                        <span>📦 Cash on Delivery</span>
+                    </label>
+
+                </div>
+
+                <button type="submit" id="place-order-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

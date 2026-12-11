@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Cart - ShopEase</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Shop<span>Ease.</span>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Products</a></li>
+                <li><a href="my-orders.html">My Orders</a></li>
+                <li><a href="wishlist.html">Wishlist ❤️</a></li>
+            </ul>
+        </nav>
+
+        <a href="cart.html" class="cart">
+            🛒 My Cart
+        </a>
+
+    </header>
+
+
+    <!-- MAIN CART SECTION -->
+    <main class="shopping-cart cart-page">
+
+        <div class="cart-heading">
+
+            <span>YOUR SHOPPING BAG</span>
+
+            <h1>My Shopping Cart 🛒</h1>
+
+            <p>Review your selected products before checkout.</p>
+
+        </div>
+
+
+        <!-- CART CONTENT -->
+        <div class="cart-layout">
+
+            <section class="cart-products-section">
+
+                <h2>Cart Items</h2>
+
+                <div id="cart-items">
+                    <p>Your cart is empty!</p>
+                </div>
+
+                <a href="index.html#products" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+
+            </section>
+
+
+            <!-- ORDER SUMMARY -->
+            <aside class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <strong>₹<span id="cart-total">0</span></strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <strong>Calculated at checkout</strong>
+                </div>
+
+                <hr>
+
+                <div class="summary-total">
+                    <span>Total Amount</span>
+                    <strong>₹<span id="cart-total-copy">0</span></strong>
+                </div>
+
+                <button type="button" id="checkout-btn">
+                    Proceed to Checkout →
+                </button>
+
+                <p class="secure-message">
+                    🔒 Secure Shopping Experience
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>Shop<span>Ease.</span></h2>
+
+        <p>Your Style, Your Choice, Your Shopping Destination.</p>
+
+        <p class="copyright">
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

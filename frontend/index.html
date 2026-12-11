@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="#home" class="logo">Shop<span>Ease.</span></a>
+        <li><a href="my-orders.html">My Orders</a></li>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="my-orders.html">My Orders</a></li>
+                <li><a href="wishlist.html">❤️ Wishlist</a></li>
+                <li><a href="profile.html">👤 My Profile</a></li>
+            </ul>
+        </nav>
+
+        <div class="navbar-actions">
+
+            <a href="cart.html" class="cart">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </a>
+
+            <div id="user-account" hidden>
+                <span id="welcome-user"></span>
+                <button type="button" id="logout-btn">Logout</button>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">WELCOME TO SHOPEASE</span>
+
+                <h1>
+                    Discover Your Style.
+                    <span>Shop Your Way.</span>
+                </h1>
+
+                <p>
+                    Explore amazing collections of shoes, bags and watches.
+                    Find your favourite products at affordable prices.
+                    Enjoy a simple and convenient shopping experience.
+                </p>
+
+                <button class="shop-btn"
+                    onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+                    Shop Now →
+                </button>
+
+                <div class="hero-highlights">
+                    <div>
+                        <strong>Quality</strong>
+                        <small>Products</small>
+                    </div>
+
+                    <div>
+                        <strong>Easy</strong>
+                        <small>Shopping</small>
+                    </div>
+
+                    <div>
+                        <strong>Best</strong>
+                        <small>Experience</small>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+                    alt="ShopEase Shopping Collection">
+            </div>
+
+        </section>
+
+
+        <!-- PRODUCTS SECTION -->
+        <section class="products" id="products">
+
+            <div class="section-heading">
+                <span>OUR COLLECTION</span>
+                <h2>Explore Our Products</h2>
+                <p>Discover products that match your style.</p>
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="🔍 Search your favourite products..."
+                >
+
+            </div>
+
+
+            <!-- CATEGORY FILTER -->
+            <div class="category-filter">
+
+                <button class="category-btn active" data-category="all">
+                    All Products
+                </button>
+
+                <button class="category-btn" data-category="shoes">
+                    Shoes
+                </button>
+
+                <button class="category-btn" data-category="bags">
+                    Bags
+                </button>
+
+                <button class="category-btn" data-category="watches">
+                    Watches
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT CARDS -->
+            <div class="product-container">
+
+
+                <!-- PRODUCT 1 -->
+                <div class="product-card" data-category="shoes">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                            alt="Stylish Shoes">
+
+                        <span class="product-label">Popular</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">SHOES</span>
+
+                        <h3>Stylish Shoes</h3>
+
+                        <p class="product-price">₹1,499</p>
+
+                        <button type="button" class="add-cart-btn">
+                            Add to Cart
+                        </button>
+
+                        <button
+                            type="button"
+                            class="view-details-btn"
+                            onclick="window.location.href='product-details.html?id=shoes'">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="product-card" data-category="bags">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
+                            alt="Fashion Bag">
+
+                        <span class="product-label">Trending</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">BAGS</span>
+
+                        <h3>Fashion Bag</h3>
+
+                        <p class="product-price">₹1,999</p>
+
+                        <button type="button" class="add-cart-btn">
+                            Add to Cart
+                        </button>
+
+                        <button
+                            type="button"
+                            class="view-details-btn"
+                            onclick="window.location.href='product-details.html?id=bags'">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="product-card" data-category="watches">
+
+                    <div class="product-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                            alt="Classic Watch">
+
+                        <span class="product-label">Featured</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">WATCHES</span>
+
+                        <h3>Classic Watch</h3>
+
+                        <p class="product-price">₹2,499</p>
+
+                        <button type="button" class="add-cart-btn">
+                            Add to Cart
+                        </button>
+
+                        <button
+                            type="button"
+                            class="view-details-btn"
+                            onclick="window.location.href='product-details.html?id=watches'">
+                            View Details
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <span>ABOUT US</span>
+
+                <h2>Shopping Made Simple with ShopEase</h2>
+
+                <p>
+                    ShopEase is an online shopping website designed
+                    to make shopping easy and convenient.
+                    Explore different products, manage your wishlist,
+                    add products to your cart and place orders easily.
+                </p>
+
+                <button class="shop-btn"
+                    onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+                    Explore Products →
+                </button>
+
+            </div>
+
+            <div class="about-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=800"
+                    alt="ShopEase Store">
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact Us</h2>
+
+            <p>Have any questions? We would love to hear from you.</p>
+
+            <a href="mailto:support@shopease.com">
+                ✉ support@shopease.com
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>Shop<span>Ease.</span></h2>
+
+        <p>Your Style, Your Choice, Your Shopping Destination.</p>
+
+        <p class="copyright">
+            © 2026 ShopEase. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
