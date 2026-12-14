@@ -1,4 +1,5 @@
-const API_BASE_URL = "https://shopease-odsg.onrender.com/api/accounts";
+const API_BASE_URL = "https://shopease-backend-qmmb.onrender.com/api/accounts";
+
 
 // SAVE LOGIN DATA
 function saveLoginData(data) {
